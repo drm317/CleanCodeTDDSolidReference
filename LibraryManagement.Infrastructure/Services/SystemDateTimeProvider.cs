@@ -1,0 +1,8 @@
+using LibraryManagement.Domain.Interfaces;
+
+namespace LibraryManagement.Infrastructure.Services;
+
+public class SystemDateTimeProvider : IDateTimeProvider
+{
+    public DateTime UtcNow => DateTime.UtcNow;
+}
