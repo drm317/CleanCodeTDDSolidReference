@@ -2,7 +2,7 @@
 
 A C# project demonstrating **SOLID design principles**, **Test-Driven Development (TDD)**, **acceptance testing**, and **clean code practices**.
 
-## 🏗️ Project Structure
+## Project Structure
 
 ```
 LibraryManagement/
@@ -18,7 +18,7 @@ LibraryManagement/
 └── LibraryManagement.AcceptanceTests/     # Integration tests
 ```
 
-## 🚀 Running the Project
+## Running the Project
 
 ```bash
 # Run the demo application
@@ -34,7 +34,7 @@ dotnet test LibraryManagement.AcceptanceTests
 dotnet test
 ```
 
-## 🎯 SOLID Principles Demonstrated
+## SOLID Principles
 
 ### 1. Single Responsibility Principle (SRP)
 Each class has one reason to change:
@@ -73,7 +73,7 @@ High-level modules don't depend on low-level modules; both depend on abstraction
 - **Application layer** composes dependencies through constructor injection
 - **Infrastructure** implements the interfaces defined in the domain
 
-## 🧪 Test-Driven Development (TDD)
+## Test-Driven Development (TDD)
 
 The project follows the Red-Green-Refactor cycle:
 
@@ -85,7 +85,7 @@ The project follows the Red-Green-Refactor cycle:
 - **Integration Tests** (`LibraryManagement.AcceptanceTests/LibrarySystemAcceptanceTests.cs:1`) - Test complete user scenarios
 - **End-to-End Workflows** - Verify the system works as a whole
 
-## 🧹 Clean Code Practices
+## Clean Code Practices
 
 ### Naming Conventions
 - **Descriptive Names** - `BookBorrowingService`, `GetOverdueBooksAsync`
